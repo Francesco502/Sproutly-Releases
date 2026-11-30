@@ -4,14 +4,20 @@
 
 ## Android 公开测试版
 
-当前版本为 **0.4.1 Beta 2（2064）**，适用于 Android 7.0 及以上的 ARM64 手机。
+当前版本为 **0.5.0 Beta 1（2066）**，适用于 Android 7.0 及以上的 ARM64 手机。
 
-[下载 APK（26.67 MiB）](https://github.com/Francesco502/Sproutly-Releases/releases/download/android-v0.4.1-beta.2/Sproutly-0.4.1-beta.2-2064-arm64.apk) · [本版说明与文件校验](https://github.com/Francesco502/Sproutly-Releases/releases/tag/android-v0.4.1-beta.2) · [历史版本](https://github.com/Francesco502/Sproutly-Releases/releases)
+[下载 APK（27.42 MiB）](https://github.com/Francesco502/Sproutly-Releases/releases/download/android-app-v0.5.0-beta.1/Sproutly-0.5.0-beta.1-2066-arm64.apk) · [发布说明与校验文件](https://github.com/Francesco502/Sproutly-Releases/releases/tag/android-app-v0.5.0-beta.1) · [历史版本](https://github.com/Francesco502/Sproutly-Releases/releases)
 
-## 安装与升级
+## 安装与迁移
 
-- **已安装 Android 公开测试版**　可在芽语「设置」中检查更新，也可下载 APK 覆盖安装。已验证从 2062 升级到 2064 后仍可访问原有记录和配对。
-- **已安装 2052、2057 等早期试装版**　请先在旧应用中导出密码备份。安装新版后，在添加记录或配对前恢复备份。确认记录和附件都能打开后，再决定是否移除旧版。新安装需重新配对。
-- **已安装本次 2064 签名候选包**　与公开发布的 APK 一致，可继续使用。
+首次安装时，下载并安装上面的 `2066` APK。
 
-iOS 版仍在验收阶段。各平台的下载入口会随对应版本发布。
+从 `2065` 迁移时，两个版本可以同时安装，桌面均显示「芽语」。在「设置 → 关于与更新」查看构建号即可区分。
+
+1. 在旧版打开「设置 → 数据与备份 → 备份与恢复 → 导出加密备份」，设置备份密码并保存文件。
+2. 安装 `2066` 后，从系统安装界面点「打开」进入新版。在添加记录或配对前，通过「从备份恢复」选择备份文件并输入密码。
+3. 核对记录与档案原件。两位伴侣各自恢复后，从新版的「伴侣与共享」重新配对。
+
+两版各自检查更新。可在原包名上继续使用 [0.4.2 Beta 1（2065）](https://github.com/Francesco502/Sproutly-Releases/releases/tag/android-v0.4.2-beta.1)，也可查看 [2066 完整迁移说明](https://github.com/Francesco502/Sproutly-Releases/releases/tag/android-app-v0.5.0-beta.1)。
+
+iOS 下载入口将随对应版本发布。
