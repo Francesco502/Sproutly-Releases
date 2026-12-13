@@ -4,9 +4,9 @@
 
 ## Android 公开测试版
 
-当前版本为 **0.8.3 Beta 1（2074）**，适用于 Android 7.0 及以上的 ARM64 手机。
+当前版本为 **0.8.4 Beta 1（2075）**，适用于 Android 7.0 及以上的 ARM64 手机。
 
-[下载 APK（28.50 MiB）](https://github.com/Francesco502/Sproutly-Releases/releases/download/android-app-v0.8.3-beta.1/Sproutly-0.8.3-beta.1-2074-arm64.apk) · [发布说明与校验文件](https://github.com/Francesco502/Sproutly-Releases/releases/tag/android-app-v0.8.3-beta.1) · [历史版本](https://github.com/Francesco502/Sproutly-Releases/releases)
+[下载 APK（30.31 MiB）](https://github.com/Francesco502/Sproutly-Releases/releases/download/android-app-v0.8.4-beta.1/Sproutly-0.8.4-beta.1-2075-arm64.apk) · [发布说明与校验文件](https://github.com/Francesco502/Sproutly-Releases/releases/tag/android-app-v0.8.4-beta.1) · [历史版本](https://github.com/Francesco502/Sproutly-Releases/releases)
 
 ## 安装、升级与迁移
 
